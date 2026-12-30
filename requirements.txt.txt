@@ -1,0 +1,6 @@
+httpx
+selectolax
+pandas
+openpyxl
+playwright==1.60.0
+pyinstaller
